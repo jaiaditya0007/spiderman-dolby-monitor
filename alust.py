@@ -8,9 +8,9 @@ import subprocess
 from datetime import datetime
 
 # --- CONFIGURATION FOR ALLU CINEMAS ---
-DATES = ["20260805","20260806"]
+DATES = ["20261219"]
 VENUE_CODE = "ALUC"                  # ALLU Cinemas, Kokapet
-EVENT_CODE = "ET00502689"            # Spider-Man: Brand New Day
+EVENT_CODE = "ET00526401"            # Spider-Man: Brand New Day
 STATE_FILE = "state_alust.json"
 NTFY_TOPIC = "alusdolby"
 MAX_RUNTIME_SECONDS = (5 * 3600) + (55 * 60) # 5 hours 55 mins
@@ -324,7 +324,7 @@ def main():
                         
                         msg = (
                             f"[{newly_unblocked_count}] BND DOLBY.\n"
-                            f"{rows_str} rows unblocked for #SpiderManBrandNewDay at ALLU Cinemas Dolby Screen.\n\n"
+                            f"{rows_str} rows unblocked for #Dune at ALLU Cinemas Dolby Screen.\n\n"
                             f"{human_date}, {s_time}"
                         )
                         trigger_ntfy(msg)
